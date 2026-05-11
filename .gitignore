@@ -1,0 +1,9 @@
+.DS_Store
+node_modules
+dist
+
+cypress/videos
+cypress/screenshots
+cypress/reports
+cypress/reports.zip
+cypress/cypress-json

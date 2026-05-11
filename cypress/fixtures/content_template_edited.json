@@ -1,0 +1,508 @@
+{
+  "Values": [
+    {
+      "activity": "1"
+    },
+    {
+      "activity": "1"
+    },
+    {
+      "activity": "1"
+    },
+    {
+      "activity": "2"
+    },
+    {
+      "activity": "2"
+    },
+    {
+      "activity": "3"
+    },
+    {
+      "activity": "3"
+    },
+    {
+      "activity": "3"
+    },
+    {
+      "activity": "3"
+    },
+    {
+      "activity": "3"
+    },
+    {
+      "activity": "3"
+    },
+    {
+      "activity": "3"
+    },
+    {
+      "activity": "3"
+    },
+    {
+      "activity": "3"
+    },
+    {
+      "activity": "3"
+    },
+    {
+      "activity": "3"
+    },
+    {
+      "activity": "3"
+    },
+    {
+      "activity": "3"
+    },
+    {
+      "activity": "4"
+    },
+    {
+      "activity": "4"
+    },
+    {
+      "activity": "4"
+    },
+    {
+      "order": "1"
+    },
+    {
+      "order": "2"
+    },
+    {
+      "order": "3"
+    },
+    {
+      "order": "1"
+    },
+    {
+      "order": "2"
+    },
+    {
+      "order": "1"
+    },
+    {
+      "order": "2"
+    },
+    {
+      "order": "3"
+    },
+    {
+      "order": "4"
+    },
+    {
+      "order": "5"
+    },
+    {
+      "order": "6"
+    },
+    {
+      "order": "7"
+    },
+    {
+      "order": "8"
+    },
+    {
+      "order": "9"
+    },
+    {
+      "order": "10"
+    },
+    {
+      "order": "11"
+    },
+    {
+      "order": "12"
+    },
+    {
+      "order": "13"
+    },
+    {
+      "order": "1"
+    },
+    {
+      "order": "2"
+    },
+    {
+      "order": "3"
+    },
+    {
+      "taskOrder": " 1 "
+    },
+    {
+      "taskOrder": " 2 "
+    },
+    {
+      "taskOrder": " 3 "
+    },
+    {
+      "taskOrder": " 4 "
+    },
+    {
+      "taskOrder": " 5 "
+    },
+    {
+      "taskOrder": " 6 "
+    },
+    {
+      "taskOrder": " 7 "
+    },
+    {
+      "taskOrder": " 8 "
+    },
+    {
+      "taskOrder": " 9 "
+    },
+    {
+      "taskOrder": " 10 "
+    },
+    {
+      "taskOrder": " 11 "
+    },
+    {
+      "taskOrder": " 12 "
+    },
+    {
+      "taskOrder": " 13 "
+    },
+    {
+      "taskOrder": " 14 "
+    },
+    {
+      "taskOrder": " 15 "
+    },
+    {
+      "taskOrder": " 16 "
+    },
+    {
+      "taskOrder": " 17 "
+    },
+    {
+      "taskOrder": " 18 "
+    },
+    {
+      "taskOrder": " 19 "
+    },
+    {
+      "taskOrder": " 20 "
+    },
+    {
+      "taskOrder": " 21 "
+    },
+    {
+      "task": "Samoštúdium"
+    },
+    {
+      "task": "Videosamoštúdium"
+    },
+    {
+      "task": "Automatický test"
+    },
+    {
+      "task": "Webinár"
+    },
+    {
+      "task": "Automatický test"
+    },
+    {
+      "task": "Otvorený test"
+    },
+    {
+      "task": "Zadanie"
+    },
+    {
+      "task": "Projekt"
+    },
+    {
+      "task": "Doplňovačka"
+    },
+    {
+      "task": "Párovačka"
+    },
+    {
+      "task": "Preferenčný test"
+    },
+    {
+      "task": "Preklad"
+    },
+    {
+      "task": "Anketa"
+    },
+    {
+      "task": "Spätná väzba"
+    },
+    {
+      "task": "Osobnostný test"
+    },
+    {
+      "task": "Diskusia"
+    },
+    {
+      "task": "Checklist"
+    },
+    {
+      "task": "IQ test"
+    },
+    {
+      "task": "Spoločná práca s lektorom"
+    },
+    {
+      "task": "Potvrdenie absolvovania"
+    },
+    {
+      "task": "Cvičenie"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "xpPoints": "3000"
+    },
+    {
+      "xpPoints": "3000"
+    },
+    {
+      "xpPoints": "3000"
+    },
+    {
+      "xpPoints": "4500"
+    },
+    {
+      "xpPoints": "4500"
+    },
+    {
+      "xpPoints": "6000"
+    },
+    {
+      "xpPoints": "6000"
+    },
+    {
+      "xpPoints": "6000"
+    },
+    {
+      "xpPoints": "6000"
+    },
+    {
+      "xpPoints": "6000"
+    },
+    {
+      "xpPoints": "6000"
+    },
+    {
+      "xpPoints": "6000"
+    },
+    {
+      "xpPoints": "6000"
+    },
+    {
+      "xpPoints": "6000"
+    },
+    {
+      "xpPoints": "6000"
+    },
+    {
+      "xpPoints": "6000"
+    },
+    {
+      "xpPoints": "6000"
+    },
+    {
+      "xpPoints": "6000"
+    },
+    {
+      "xpPoints": "4500"
+    },
+    {
+      "xpPoints": "4500"
+    },
+    {
+      "xpPoints": "4500"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToComplete": "0:30"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "1:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "0:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "1:30"
+    }
+  ]
+}

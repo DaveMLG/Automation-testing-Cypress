@@ -1,0 +1,72 @@
+{
+  "student1 - uloha 0": [
+    {
+      "percentoVypracovaniaUlohy": 66.67,
+      "buttonClass": "green-bck",
+      "pocetXpBodov": 3000,
+      "narocnost": 1,
+      "menovatel": 3000,
+      "citatel": 2000
+    }
+  ],
+  "student1 - uloha 1": [
+    {
+      "percentoVypracovaniaUlohy": 14,
+      "buttonClass": "red-bck",
+      "pocetXpBodov": 6000,
+      "narocnost": 1,
+      "menovatel": 6000,
+      "citatel": 840
+    }
+  ],
+  "student1 - uloha 2": [
+    {
+      "percentoVypracovaniaUlohy": 11,
+      "buttonClass": "red-bck",
+      "pocetXpBodov": 6000,
+      "narocnost": 1,
+      "menovatel": 6000,
+      "citatel": 660
+    }
+  ],
+  "student1 - uloha 3": [
+    {
+      "percentoVypracovaniaUlohy": 55,
+      "buttonClass": "orange-bck",
+      "pocetXpBodov": 6000,
+      "narocnost": 2,
+      "menovatel": 12000,
+      "citatel": 6600
+    }
+  ],
+  "student1 - uloha 4": [
+    {
+      "percentoVypracovaniaUlohy": 100,
+      "buttonClass": "green-bck",
+      "pocetXpBodov": 6000,
+      "narocnost": 1,
+      "menovatel": 6000,
+      "citatel": 6000
+    }
+  ],
+  "student1 - uloha 5": [
+    {
+      "percentoVypracovaniaUlohy": 100,
+      "buttonClass": "green-bck",
+      "pocetXpBodov": 6000,
+      "narocnost": 1,
+      "menovatel": 6000,
+      "citatel": 6000
+    }
+  ],
+  "student1 - uloha 6": [
+    {
+      "percentoVypracovaniaUlohy": 0,
+      "buttonClass": "red-bck",
+      "pocetXpBodov": 6000,
+      "narocnost": 1,
+      "menovatel": 6000,
+      "citatel": 0
+    }
+  ]
+}

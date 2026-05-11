@@ -1,0 +1,718 @@
+{
+  "Values": [
+    {
+      "order": "1"
+    },
+    {
+      "order": "2"
+    },
+    {
+      "order": "3"
+    },
+    {
+      "order": "4"
+    },
+    {
+      "order": "5"
+    },
+    {
+      "order": "6"
+    },
+    {
+      "order": "7"
+    },
+    {
+      "order": "8"
+    },
+    {
+      "order": "9"
+    },
+    {
+      "order": "10"
+    },
+    {
+      "order": "11"
+    },
+    {
+      "order": "12"
+    },
+    {
+      "order": "13"
+    },
+    {
+      "order": "1"
+    },
+    {
+      "order": "2"
+    },
+    {
+      "order": "3"
+    },
+    {
+      "order": "4"
+    },
+    {
+      "order": "5"
+    },
+    {
+      "order": "6"
+    },
+    {
+      "order": "7"
+    },
+    {
+      "order": "8"
+    },
+    {
+      "order": "9"
+    },
+    {
+      "order": "1"
+    },
+    {
+      "order": "2"
+    },
+    {
+      "order": "3"
+    },
+    {
+      "order": "4"
+    },
+    {
+      "order": "5"
+    },
+    {
+      "order": "6"
+    },
+    {
+      "order": "7"
+    },
+    {
+      "order": "8"
+    },
+    {
+      "order": "1"
+    },
+    {
+      "order": "2"
+    },
+    {
+      "order": "3"
+    },
+    {
+      "order": "4"
+    },
+    {
+      "taskOrder": "1"
+    },
+    {
+      "taskOrder": "2"
+    },
+    {
+      "taskOrder": "3"
+    },
+    {
+      "taskOrder": "4"
+    },
+    {
+      "taskOrder": "5"
+    },
+    {
+      "taskOrder": "6"
+    },
+    {
+      "taskOrder": "7"
+    },
+    {
+      "taskOrder": "8"
+    },
+    {
+      "taskOrder": "9"
+    },
+    {
+      "taskOrder": "10"
+    },
+    {
+      "taskOrder": "11"
+    },
+    {
+      "taskOrder": "12"
+    },
+    {
+      "taskOrder": "13"
+    },
+    {
+      "taskOrder": "14"
+    },
+    {
+      "taskOrder": "15"
+    },
+    {
+      "taskOrder": "16"
+    },
+    {
+      "taskOrder": "17"
+    },
+    {
+      "taskOrder": "18"
+    },
+    {
+      "taskOrder": "19"
+    },
+    {
+      "taskOrder": "20"
+    },
+    {
+      "taskOrder": "21"
+    },
+    {
+      "taskOrder": "22"
+    },
+    {
+      "taskOrder": "23"
+    },
+    {
+      "taskOrder": "24"
+    },
+    {
+      "taskOrder": "25"
+    },
+    {
+      "taskOrder": "26"
+    },
+    {
+      "taskOrder": "27"
+    },
+    {
+      "taskOrder": "28"
+    },
+    {
+      "taskOrder": "29"
+    },
+    {
+      "taskOrder": "30"
+    },
+    {
+      "taskOrder": "31"
+    },
+    {
+      "taskOrder": "32"
+    },
+    {
+      "taskOrder": "33"
+    },
+    {
+      "taskOrder": "34"
+    },
+    {
+      "task": "Videosamostudium"
+    },
+    {
+      "task": "Automaticky test"
+    },
+    {
+      "task": "Videosamostudium"
+    },
+    {
+      "task": "Automaticky test"
+    },
+    {
+      "task": "Videosamostudium"
+    },
+    {
+      "task": "Automaticky test"
+    },
+    {
+      "task": "Videosamostudium"
+    },
+    {
+      "task": "Automaticky test"
+    },
+    {
+      "task": "Videosamostudium"
+    },
+    {
+      "task": "Automaticky test"
+    },
+    {
+      "task": "Videosamostudium"
+    },
+    {
+      "task": "Automaticky test"
+    },
+    {
+      "task": "Potvrdenie absolvovania"
+    },
+    {
+      "task": "Webinar"
+    },
+    {
+      "task": "Diskusia"
+    },
+    {
+      "task": "Spolocna praca s lektorom"
+    },
+    {
+      "task": "Doplnovacka"
+    },
+    {
+      "task": "Spolocna praca s lektorom"
+    },
+    {
+      "task": "Doplnovacka"
+    },
+    {
+      "task": "Spolocna praca s lektorom"
+    },
+    {
+      "task": "Doplnovacka"
+    },
+    {
+      "task": "Potvrdenie absolvovania"
+    },
+    {
+      "task": "Doplnovacka"
+    },
+    {
+      "task": "Doplnovacka"
+    },
+    {
+      "task": "Doplnovacka"
+    },
+    {
+      "task": "Doplnovacka"
+    },
+    {
+      "task": "Doplnovacka"
+    },
+    {
+      "task": "Doplnovacka"
+    },
+    {
+      "task": "Projekt"
+    },
+    {
+      "task": "Potvrdenie absolvovania"
+    },
+    {
+      "task": "Webinar"
+    },
+    {
+      "task": "Diskusia"
+    },
+    {
+      "task": "Potvrdenie absolvovania"
+    },
+    {
+      "task": "Potvrdenie absolvovania"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Nízka"
+    },
+    {
+      "difficulty": "Stredná"
+    },
+    {
+      "difficulty": "Stredná"
+    },
+    {
+      "difficulty": "Stredná"
+    },
+    {
+      "difficulty": "Stredná"
+    },
+    {
+      "difficulty": "Stredná"
+    },
+    {
+      "difficulty": "Stredná"
+    },
+    {
+      "difficulty": "Stredná"
+    },
+    {
+      "difficulty": "Stredná"
+    },
+    {
+      "difficulty": "Stredná"
+    },
+    {
+      "difficulty": "Vysoká"
+    },
+    {
+      "difficulty": "Vysoká"
+    },
+    {
+      "difficulty": "Vysoká"
+    },
+    {
+      "difficulty": "Vysoká"
+    },
+    {
+      "difficulty": "Vysoká"
+    },
+    {
+      "difficulty": "Vysoká"
+    },
+    {
+      "difficulty": "Vysoká"
+    },
+    {
+      "difficulty": "Vysoká"
+    },
+    {
+      "difficulty": "Stredná"
+    },
+    {
+      "difficulty": "Stredná"
+    },
+    {
+      "difficulty": "Stredná"
+    },
+    {
+      "difficulty": "Stredná"
+    },
+    {
+      "taskOrder": "700"
+    },
+    {
+      "taskOrder": "300"
+    },
+    {
+      "taskOrder": "700"
+    },
+    {
+      "taskOrder": "300"
+    },
+    {
+      "taskOrder": "700"
+    },
+    {
+      "taskOrder": "300"
+    },
+    {
+      "taskOrder": "700"
+    },
+    {
+      "taskOrder": "300"
+    },
+    {
+      "taskOrder": "700"
+    },
+    {
+      "taskOrder": "300"
+    },
+    {
+      "taskOrder": "700"
+    },
+    {
+      "taskOrder": "200"
+    },
+    {
+      "taskOrder": "100"
+    },
+    {
+      "taskOrder": "300"
+    },
+    {
+      "taskOrder": "2250"
+    },
+    {
+      "taskOrder": "3750"
+    },
+    {
+      "taskOrder": "1500"
+    },
+    {
+      "taskOrder": "3750"
+    },
+    {
+      "taskOrder": "1500"
+    },
+    {
+      "taskOrder": "3750"
+    },
+    {
+      "taskOrder": "1500"
+    },
+    {
+      "taskOrder": "150"
+    },
+    {
+      "taskOrder": "2000"
+    },
+    {
+      "taskOrder": "2000"
+    },
+    {
+      "taskOrder": "2000"
+    },
+    {
+      "taskOrder": "2000"
+    },
+    {
+      "taskOrder": "2000"
+    },
+    {
+      "taskOrder": "2000"
+    },
+    {
+      "taskOrder": "29400"
+    },
+    {
+      "taskOrder": "200"
+    },
+    {
+      "taskOrder": "300"
+    },
+    {
+      "taskOrder": "12750"
+    },
+    {
+      "taskOrder": "150"
+    },
+    {
+      "taskOrder": "150"
+    },
+    {
+      "estimatedTimeToComplete": "00:07"
+    },
+    {
+      "estimatedTimeToComplete": "00:03"
+    },
+    {
+      "estimatedTimeToComplete": "00:07"
+    },
+    {
+      "estimatedTimeToComplete": "00:03"
+    },
+    {
+      "estimatedTimeToComplete": "00:07"
+    },
+    {
+      "estimatedTimeToComplete": "00:03"
+    },
+    {
+      "estimatedTimeToComplete": "00:07"
+    },
+    {
+      "estimatedTimeToComplete": "00:03"
+    },
+    {
+      "estimatedTimeToComplete": "00:07"
+    },
+    {
+      "estimatedTimeToComplete": "00:03"
+    },
+    {
+      "estimatedTimeToComplete": "00:07"
+    },
+    {
+      "estimatedTimeToComplete": "00:02"
+    },
+    {
+      "estimatedTimeToComplete": "00:01"
+    },
+    {
+      "estimatedTimeToComplete": "00:02"
+    },
+    {
+      "estimatedTimeToComplete": "00:15"
+    },
+    {
+      "estimatedTimeToComplete": "00:25"
+    },
+    {
+      "estimatedTimeToComplete": "00:10"
+    },
+    {
+      "estimatedTimeToComplete": "00:25"
+    },
+    {
+      "estimatedTimeToComplete": "00:10"
+    },
+    {
+      "estimatedTimeToComplete": "00:25"
+    },
+    {
+      "estimatedTimeToComplete": "00:10"
+    },
+    {
+      "estimatedTimeToComplete": "00:01"
+    },
+    {
+      "estimatedTimeToComplete": "00:10"
+    },
+    {
+      "estimatedTimeToComplete": "00:10"
+    },
+    {
+      "estimatedTimeToComplete": "00:10"
+    },
+    {
+      "estimatedTimeToComplete": "00:10"
+    },
+    {
+      "estimatedTimeToComplete": "00:10"
+    },
+    {
+      "estimatedTimeToComplete": "00:10"
+    },
+    {
+      "estimatedTimeToComplete": "02:27"
+    },
+    {
+      "estimatedTimeToComplete": "00:01"
+    },
+    {
+      "estimatedTimeToComplete": "00:02"
+    },
+    {
+      "estimatedTimeToComplete": "01:25"
+    },
+    {
+      "estimatedTimeToComplete": "00:01"
+    },
+    {
+      "estimatedTimeToComplete": "00:01"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "02:03"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "01:59"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    },
+    {
+      "estimatedTimeToEvaluate": "00:00"
+    }
+  ]
+}

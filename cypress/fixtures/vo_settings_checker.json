@@ -1,0 +1,595 @@
+{
+  "Values": [
+    {
+      "guaratorName": "cy go"
+    },
+    {
+      "type": "Vzdelávacie"
+    },
+    {
+      "Title": "G školenie AAA"
+    },
+    {
+      "PortalTitle": "G školenie AAA"
+    },
+    {
+      "languages": "sk"
+    },
+    {
+      "HoverDescription": "Toto je popis pri prejdení myšou"
+    },
+    {
+      "LecturerInstruction": "Inštrukcie pre lektora"
+    },
+    {
+      "StudentInstruction": "Inštrukcie pre študenta"
+    },
+    {
+      "productOwner": "vo, cyvo, cy"
+    },
+    {
+      "TestAutomatedLevelOfDegressiveAssesment": "2"
+    },
+    {
+      "TestOpenLevelOfDegressiveAssesment": "5"
+    },
+    {
+      "ImportanceCoefficientLevelLow": "1"
+    },
+    {
+      "ImportanceCoefficientLevelMedium": "1.5"
+    },
+    {
+      "ImportanceCoefficientLevelHigh": "2"
+    },
+    {
+      "ManualTaskMultiplicator": "12"
+    },
+    {
+      "ActivityLanguageId": "sk"
+    },
+    {
+      "ActivityInput": "1"
+    },
+    {
+      "ActivityInput": "Príprava"
+    },
+    {
+      "ActivityInput": "1"
+    },
+    {
+      "ActivityInput": "1:00"
+    },
+    {
+      "ActivityInput": "40"
+    },
+    {
+      "ActivityInput": "2"
+    },
+    {
+      "ActivityInput": "Seminár"
+    },
+    {
+      "ActivityInput": "1.5"
+    },
+    {
+      "ActivityInput": "2:00"
+    },
+    {
+      "ActivityInput": "20"
+    },
+    {
+      "ActivityInput": "3"
+    },
+    {
+      "ActivityInput": "Zadania"
+    },
+    {
+      "ActivityInput": "2"
+    },
+    {
+      "ActivityInput": "3:30"
+    },
+    {
+      "ActivityInput": "40"
+    },
+    {
+      "ActivityInput": "4"
+    },
+    {
+      "ActivityInput": "Cvičenie"
+    },
+    {
+      "ActivityInput": "1.5"
+    },
+    {
+      "ActivityInput": "1:30"
+    },
+    {
+      "ActivityInput": "25"
+    },
+    {
+      "ActivityCheckbox": "no"
+    },
+    {
+      "ActivityCheckbox": "no"
+    },
+    {
+      "ActivityCheckbox": "yes"
+    },
+    {
+      "ActivityCheckbox": "no"
+    },
+    {
+      "ActivityCheckbox": "no"
+    },
+    {
+      "ActivityCheckbox": "no"
+    },
+    {
+      "ActivityCheckbox": "yes"
+    },
+    {
+      "ActivityCheckbox": "no"
+    },
+    {
+      "MetricCategoryLanguageId": "sk"
+    },
+    {
+      "MetricCategories": "Certifikačná úloha"
+    },
+    {
+      "MetricCategories": "Opakujúca sa úloha"
+    },
+    {
+      "MetricCategories": "Záverečná skúška"
+    },
+    {
+      "MetricCategories": "Projekt"
+    },
+    {
+      "MetricCategories": "1 skuska-prenos do org"
+    },
+    {
+      "MetricCategories": "test metriková kategória"
+    },
+    {
+      "MetricCategories": "new new"
+    },
+    {
+      "MetricCategories": "lalala"
+    },
+    {
+      "availableTasks": "Príprava"
+    },
+    {
+      "availableTasks": "-1"
+    },
+    {
+      "availableTasks": "1: 38250"
+    },
+    {
+      "availableTasks": "1: termEnd"
+    },
+    {
+      "availableTasks": "0"
+    },
+    {
+      "availableTasks": "0"
+    },
+    {
+      "availableTasks": "0"
+    },
+    {
+      "availableTasks": "Seminár"
+    },
+    {
+      "availableTasks": "0"
+    },
+    {
+      "availableTasks": "1: 38250"
+    },
+    {
+      "availableTasks": "0: termBeginning"
+    },
+    {
+      "availableTasks": "0"
+    },
+    {
+      "availableTasks": "0"
+    },
+    {
+      "availableTasks": "-10"
+    },
+    {
+      "availableTasks": "Zadania"
+    },
+    {
+      "availableTasks": "0"
+    },
+    {
+      "availableTasks": "1: 38250"
+    },
+    {
+      "availableTasks": "1: termEnd"
+    },
+    {
+      "availableTasks": "0"
+    },
+    {
+      "availableTasks": "0"
+    },
+    {
+      "availableTasks": "0"
+    },
+    {
+      "availableTasks": "Cvičenie"
+    },
+    {
+      "availableTasks": "0"
+    },
+    {
+      "availableTasks": "2: 38252"
+    },
+    {
+      "availableTasks": "0: termBeginning"
+    },
+    {
+      "availableTasks": "0"
+    },
+    {
+      "availableTasks": "0"
+    },
+    {
+      "availableTasks": "-10"
+    },
+    {
+      "timeValuesTasksOnTime": "Príprava"
+    },
+    {
+      "timeValuesTasksOnTime": "1"
+    },
+    {
+      "timeValuesTasksOnTime": "1: 38250"
+    },
+    {
+      "timeValuesTasksOnTime": "1: termBeginning"
+    },
+    {
+      "timeValuesTasksOnTime": "0"
+    },
+    {
+      "timeValuesTasksOnTime": "0"
+    },
+    {
+      "timeValuesTasksOnTime": "0"
+    },
+    {
+      "timeValuesTasksOnTime": "Seminár"
+    },
+    {
+      "timeValuesTasksOnTime": "2"
+    },
+    {
+      "timeValuesTasksOnTime": "1: 38250"
+    },
+    {
+      "timeValuesTasksOnTime": "1: termBeginning"
+    },
+    {
+      "timeValuesTasksOnTime": "0"
+    },
+    {
+      "timeValuesTasksOnTime": "0"
+    },
+    {
+      "timeValuesTasksOnTime": "0"
+    },
+    {
+      "timeValuesTasksOnTime": "Zadania"
+    },
+    {
+      "timeValuesTasksOnTime": "2"
+    },
+    {
+      "timeValuesTasksOnTime": "1: 38250"
+    },
+    {
+      "timeValuesTasksOnTime": "1: termBeginning"
+    },
+    {
+      "timeValuesTasksOnTime": "0"
+    },
+    {
+      "timeValuesTasksOnTime": "0"
+    },
+    {
+      "timeValuesTasksOnTime": "0"
+    },
+    {
+      "timeValuesTasksOnTime": "Cvičenie"
+    },
+    {
+      "timeValuesTasksOnTime": "2"
+    },
+    {
+      "timeValuesTasksOnTime": "1: 38250"
+    },
+    {
+      "timeValuesTasksOnTime": "1: termBeginning"
+    },
+    {
+      "timeValuesTasksOnTime": "0"
+    },
+    {
+      "timeValuesTasksOnTime": "0"
+    },
+    {
+      "timeValuesTasksOnTime": "0"
+    },
+    {
+      "timeValuesPastTime": "Príprava"
+    },
+    {
+      "timeValuesPastTime": "3"
+    },
+    {
+      "timeValuesPastTime": "1: 38250"
+    },
+    {
+      "timeValuesPastTime": "0: termBeginning"
+    },
+    {
+      "timeValuesPastTime": "0"
+    },
+    {
+      "timeValuesPastTime": "0"
+    },
+    {
+      "timeValuesPastTime": "0"
+    },
+    {
+      "timeValuesPastTime": "Seminár"
+    },
+    {
+      "timeValuesPastTime": "4"
+    },
+    {
+      "timeValuesPastTime": "1: 38250"
+    },
+    {
+      "timeValuesPastTime": "0: termBeginning"
+    },
+    {
+      "timeValuesPastTime": "0"
+    },
+    {
+      "timeValuesPastTime": "0"
+    },
+    {
+      "timeValuesPastTime": "0"
+    },
+    {
+      "timeValuesPastTime": "Zadania"
+    },
+    {
+      "timeValuesPastTime": "4"
+    },
+    {
+      "timeValuesPastTime": "1: 38250"
+    },
+    {
+      "timeValuesPastTime": "0: termBeginning"
+    },
+    {
+      "timeValuesPastTime": "0"
+    },
+    {
+      "timeValuesPastTime": "0"
+    },
+    {
+      "timeValuesPastTime": "0"
+    },
+    {
+      "timeValuesPastTime": "Cvičenie"
+    },
+    {
+      "timeValuesPastTime": "4"
+    },
+    {
+      "timeValuesPastTime": "1: 38250"
+    },
+    {
+      "timeValuesPastTime": "0: termBeginning"
+    },
+    {
+      "timeValuesPastTime": "0"
+    },
+    {
+      "timeValuesPastTime": "0"
+    },
+    {
+      "timeValuesPastTime": "0"
+    },
+    {
+      "UnmoderatedWithEvaluation": "yes"
+    },
+    {
+      "UnmoderatedWithEvaluation": "yes"
+    },
+    {
+      "UnmoderatedWithEvaluation": "yes"
+    },
+    {
+      "UnmoderatedWithEvaluation": "yes"
+    },
+    {
+      "UnmoderatedWithEvaluation": "yes"
+    },
+    {
+      "UnmoderatedWithEvaluation": "yes"
+    },
+    {
+      "UnmoretatedInputs": "Dostupná od"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "Načas"
+    },
+    {
+      "UnmoretatedInputs": "4"
+    },
+    {
+      "UnmoretatedInputs": "1"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "Termín"
+    },
+    {
+      "UnmoretatedInputs": "8"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "Dostupná od"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "Načas"
+    },
+    {
+      "UnmoretatedInputs": "2"
+    },
+    {
+      "UnmoretatedInputs": "7"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "Termín"
+    },
+    {
+      "UnmoretatedInputs": "4"
+    },
+    {
+      "UnmoretatedInputs": "5"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "UnmoretatedInputs": "0"
+    },
+    {
+      "TimeLimitedTrainings": "1"
+    },
+    {
+      "TimeLimitedCoefficient": "1.25"
+    },
+    {
+      "EvaluationSoftDeadlineAt": "4"
+    },
+    {
+      "EvaluationDeadlineAt": "7"
+    },
+    {
+      "TestAutomatedRepeatLimit": "3"
+    },
+    {
+      "TestOpenRepeatLimit": "1"
+    },
+    {
+      "InactiveLessonsThreshold": "3"
+    },
+    {
+      "InactivityNotificationInterval": "7"
+    },
+    {
+      "InactivityStudentNotificationThreshold": "7"
+    },
+    {
+      "InactivityStudentNotificationInterval": "3"
+    },
+    {
+      "ConsideredExercisesList": "Automatický test"
+    },
+    {
+      "ConsideredExercisesList": "Otvorený test"
+    },
+    {
+      "ConsideredExercisesList": "Zadanie"
+    },
+    {
+      "ConsideredExercisesList": "Projekt"
+    },
+    {
+      "ConsideredExercisesList": "Doplňovačka"
+    },
+    {
+      "EstimatedTimeForLessonEvaluation": "10"
+    },
+    {
+      "EstimatedLessonDurationForLecturerInTime": "3:30"
+    },
+    {
+      "EstimatedTimeForLessonDevelopment": "8"
+    },
+    {
+      "ExerciseOrderType": "0"
+    },
+    {
+      "IsTestAllowed": "no"
+    },
+    {
+      "TakingTestAfterDeadlinePassedIsBlocked": "no"
+    },
+    {
+      "TimeLimitedAllAutomatedTasks": "yes"
+    },
+    {
+      "TimeToCreateCalendarEventsInHours": "0"
+    },
+    {
+      "TimeToCreateCalendarEventsInMinutes": "15"
+    }
+  ]
+}

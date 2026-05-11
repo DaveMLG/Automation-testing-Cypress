@@ -1,0 +1,170 @@
+{
+  "PotvrdenieAbsolvovania": [
+    {
+      "useLessonName": "no"
+    },
+    {
+      "language": "sk"
+    },
+    {
+      "LengthInTime": "0:30"
+    },
+    {
+      "EstimateTimeForEvaluationInTime": "0:00"
+    },
+    {
+      "ExperiencePoints": "3000"
+    },
+    {
+      "difficulty": "100"
+    },
+    {
+      "IsTimeLimitedTask": "no"
+    },
+    {
+      "NotMandatory": "no"
+    },
+    {
+      "GuarantorId": "cy go"
+    },
+    {
+      "Guarantors": "cy go"
+    },
+    {
+      "ContentAssistants": "cy nah"
+    },
+    {
+      "Trainings": "G Manažovanie úloh AAA_2G Hromadné manažovanie úloh - kontrola tém a lekcií_AAA"
+    },
+    {
+      "lecturerInstruction": "Inštrukcie pre lektora"
+    },
+    {
+      "correctorInstruction": "Inštrukcie pre opravovača"
+    },
+    {
+      "lecturerInternalMaterial": "Interný materiál pre lektora"
+    },
+    {
+      "studentInstruction": "Inštrukcie pre študenta"
+    },
+    {
+      "Description": "Popis úlohy"
+    },
+    {
+      "Content": "Potvrdzujem absolvovanie lekcie s tým, že som:1. absolvoval webinár tejto lekcie2. odovzdal som všetky úlohy tejto lekcie3. prípadné nezrovnalosti tejto lekcie som všetkyodkonzultoval na konzultácii."
+    }
+  ],
+  "Webinar": [
+    {
+      "useLessonName": "no"
+    },
+    {
+      "language": "sk"
+    },
+    {
+      "LengthInTime": "0:30"
+    },
+    {
+      "EstimateTimeForEvaluationInTime": "0:30"
+    },
+    {
+      "ExperiencePoints": "4500"
+    },
+    {
+      "difficulty": "100"
+    },
+    {
+      "IsTimeLimitedTask": "no"
+    },
+    {
+      "NotMandatory": "no"
+    },
+    {
+      "GuarantorId": "cy go"
+    },
+    {
+      "Guarantors": "cy go"
+    },
+    {
+      "ContentAssistants": "cy nah"
+    },
+    {
+      "Trainings": "G Manažovanie úloh AAA_2G Hromadné manažovanie úloh - kontrola tém a lekcií_AAA"
+    },
+    {
+      "lecturerInstruction": "Inštrukcie pre lektora"
+    },
+    {
+      "correctorInstruction": "Inštrukcie pre opravovača"
+    },
+    {
+      "lecturerInternalMaterial": "Interný materiál pre lektora"
+    },
+    {
+      "studentInstruction": "Inštrukcie pre študenta"
+    },
+    {
+      "Description": "Popis úlohy"
+    },
+    {
+      "Content": "Ahojte, pre pripojenie na webinár/cvičenie prosím použite webovú verziu aplikácie MS Teams alebo jej standalone verziu.Po kliknutí na tento odkaz budete presmerovaní do Teamsovej skupiny, v ktorej sa bude konať webinár/cvičenie"
+    }
+  ],
+  "Cvicenie": [
+    {
+      "useLessonName": "no"
+    },
+    {
+      "language": "sk"
+    },
+    {
+      "LengthInTime": "0:30"
+    },
+    {
+      "EstimateTimeForEvaluationInTime": "0:30"
+    },
+    {
+      "ExperiencePoints": "4500"
+    },
+    {
+      "difficulty": "300"
+    },
+    {
+      "IsTimeLimitedTask": "no"
+    },
+    {
+      "NotMandatory": "no"
+    },
+    {
+      "GuarantorId": "cy go"
+    },
+    {
+      "Guarantors": "cy go"
+    },
+    {
+      "ContentAssistants": "cy nah"
+    },
+    {
+      "Trainings": "G Manažovanie úloh AAA_2G Hromadné manažovanie úloh - kontrola tém a lekcií_AAA"
+    },
+    {
+      "lecturerInstruction": "Inštrukcie pre lektora"
+    },
+    {
+      "correctorInstruction": "Inštrukcie pre opravovača"
+    },
+    {
+      "lecturerInternalMaterial": "Interný materiál pre lektora"
+    },
+    {
+      "studentInstruction": "Inštrukcie pre študenta"
+    },
+    {
+      "Description": "Popis úlohy"
+    },
+    {
+      "Content": "Ahojte, pre pripojenie na webinár/cvičenie prosím použite webovú verziu aplikácie MS Teams alebo jej standalone verziu.Po kliknutí na tento odkaz budete presmerovaní do Teamsovej skupiny, v ktorej sa bude konať webinár/cvičenie"
+    }
+  ]
+}
